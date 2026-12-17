@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Mohamed Ahmed Fawzy, Computer Science Student, AI and Python Developer" width="100%"/>
+<a href="https://mohamed-233.github.io"><img src="assets/banner.svg" alt="Mohamed Ahmed Fawzy, Computer Science Student, AI and Python Developer. Click to open the interactive portfolio" width="100%"/></a>
 
 <br/>
 
+<a href="https://mohamed-233.github.io"><img src="https://img.shields.io/badge/Portfolio-42D9FF?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/mohamed-ahmed-540631438/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=42D9FF" alt="LinkedIn"/></a>
 <a href="mailto:mano770088@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=42D9FF" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=Mohamed-233&label=Profile%20views&color=0d1117&style=for-the-badge" alt="Profile views"/>
