@@ -1,154 +1,98 @@
-[README.md](https://github.com/user-attachments/files/36463818/README.md)
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Mohamed Ahmed Fawzy — Computer Science Student | AI & Python Developer" width="100%"/>
+<img src="assets/banner.svg" alt="Mohamed Ahmed Fawzy, Computer Science Student, AI and Python Developer" width="100%"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/mohamed-ahmed-540631438/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:mano770088@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://github.com/Mohamed-233">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=42D9FF&center=true&vCenter=true&width=700&lines=Computer+Science+Student;AI+%26+Python+Developer;Interested+in+Machine+Learning+%26+Data;Building+projects+that+solve+real+problems" alt="Typing introduction"/>
+<a href="https://www.linkedin.com/in/mohamed-ahmed-540631438/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=42D9FF" alt="LinkedIn"/></a>
+<a href="mailto:mano770088@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=42D9FF" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=Mohamed-233&label=Profile%20views&color=0d1117&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
----
+<br/>
 
-## About Me
+```python
+class MohamedAhmedFawzy:
+    role      = "Computer Science Student"
+    focus     = ["Artificial Intelligence", "Machine Learning", "Data Analysis"]
+    builds    = ["intelligent systems", "data-driven apps", "tools that solve real problems"]
+    mindset   = "understand the fundamentals, ship, improve every iteration"
 
-Hello! I'm **Mohamed Ahmed Fawzy**, a Computer Science student focused on **Python development, Artificial Intelligence, and Data Analysis**.
+    def currently(self):
+        return "Building AI-powered projects with Python"
+```
 
-I enjoy understanding how things work, solving problems, and turning ideas into practical software. My approach is to keep learning, build projects that apply what I learn, and improve with every iteration.
-
-- **Currently focused on:** Python, Machine Learning, and practical software development.
-- **Interested in:** AI-powered applications, data-driven solutions, and intelligent systems.
-- **Development mindset:** Write clean code, understand the fundamentals, and keep improving.
-
----
-
-## Technical Skills
+## ⟩ Tech stack
 
 <div align="center">
 
-### Programming & Web
-<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" alt="Python, HTML, CSS and JavaScript"/>
-
-### Data, AI & Tools
-<img src="https://skillicons.dev/icons?i=sqlite,git,github,vscode&theme=dark" alt="SQLite, Git, GitHub and VS Code"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,flask,sqlite,git,github,vscode&theme=dark&perline=10" alt="Python, Java, JavaScript, HTML, CSS, Flask, SQLite, Git, GitHub, VS Code"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-6C63FF?style=flat-square" alt="Machine Learning"/>
+<img src="https://img.shields.io/badge/NumPy-0d1117?style=flat-square&logo=numpy&logoColor=42D9FF" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=42D9FF" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=42D9FF" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/XGBoost-0d1117?style=flat-square&logoColor=42D9FF" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=42D9FF" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Jupyter-0d1117?style=flat-square&logo=jupyter&logoColor=42D9FF" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/OWL%20%2F%20Prot%C3%A9g%C3%A9-0d1117?style=flat-square&logoColor=42D9FF" alt="OWL and Protégé"/>
 
 </div>
 
----
-
-## Featured Projects
+## ⟩ Featured projects
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<h3 align="center">SaveBite</h3>
-<div align="center">
-<img src="https://img.shields.io/badge/AI-Food%20Rescue-21A179?style=flat-square" alt="AI Food Rescue"/>
-</div>
+### [🍱 SaveBite](https://github.com/Mohamed-233/SaveBite)
+Food rescue platform for Nasr City, Cairo. Matches surplus meals with charities by **explainable priority scoring**, then plans the delivery with **A\*** on a real OpenStreetMap road graph.
 
-An AI-powered food rescue and priority-based distribution system designed to help connect surplus food with organizations and communities in need.
+`Python` `Streamlit` `A* search` `OpenStreetMap` `SQLite`
 
-<div align="center">
-<a href="https://github.com/Mohamed-233/SaveBite">
-  <img src="https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github" alt="Explore SaveBite"/>
-</a>
-</div>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<h3 align="center">Smart IT Help Desk</h3>
-<div align="center">
-<img src="https://img.shields.io/badge/Intelligent-IT%20Support-2878D0?style=flat-square" alt="Intelligent IT Support"/>
-</div>
+### [🎫 Smart IT Help Desk](https://github.com/Mohamed-233/Smart-IT-Help-Desk)
+University help desk where an **OWL ontology does the thinking**: the HermiT reasoner infers each ticket's category, support team and solution. No routing rules are hard-coded.
 
-An IT support ticketing project focused on organizing requests and exploring intelligent ticket classification and knowledge-based support.
+`Flask` `Java` `OWL API` `HermiT` `JavaScript`
 
-<div align="center">
-<a href="https://github.com/Mohamed-233/Smart-IT-Help-Desk">
-  <img src="https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github" alt="Explore Smart IT Help Desk"/>
-</a>
-</div>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<h3 align="center">Mental Health Predictor</h3>
-<div align="center">
-<img src="https://img.shields.io/badge/Machine-Learning-8B5CF6?style=flat-square" alt="Machine Learning"/>
-</div>
+### [🧠 Mental Health Predictor](https://github.com/Mohamed-233/Mental-Health-Predictor)
+End-to-end ML pipeline: cleaning, EDA, and a comparison of six models (Logistic Regression to XGBoost), with an interactive GUI that returns a prediction and its confidence.
 
-A machine-learning project exploring prediction from data. Visit the repository for the implementation, dataset details, and project scope.
+`Scikit-learn` `XGBoost` `Pandas` `Seaborn`
 
-<div align="center">
-<a href="https://github.com/Mohamed-233/Mental-Health-Predictor">
-  <img src="https://img.shields.io/badge/Explore%20Repository-181717?style=for-the-badge&logo=github" alt="Explore Mental Health Predictor"/>
-</a>
-</div>
+</td>
+<td width="50%" valign="top">
+
+### ⟩ What I'm working on
+- Deepening my Machine Learning fundamentals
+- Building practical AI applications end to end
+- Writing clean, documented, reproducible code
+
 </td>
 </tr>
 </table>
 
----
-
-## GitHub Overview
+## ⟩ Activity
 
 <div align="center">
 
-<a href="https://github.com/Mohamed-233">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mohamed-233&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58D8FF&icon_color=9B7BFF&text_color=E6EDF3&rank_icon=github" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/Mohamed-233">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-233&layout=compact&hide_border=true&bg_color=0D1117&title_color=58D8FF&text_color=E6EDF3" alt="Most used languages"/>
-</a>
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Mohamed-233&hide_border=true&background=0D1117&ring=58D8FF&fire=9B7BFF&currStreakLabel=58D8FF&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub contribution streak"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-233/Mohamed-233/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/Mohamed-233/Mohamed-233/output/snake.svg" alt="Contribution graph eaten by a snake" width="100%"/>
+</picture>
 
 </div>
 
----
-
-## Let's Connect
-
-I'm always interested in learning, collaborating, and discussing ideas around Python, AI, and software development.
-
 <div align="center">
-
-<a href="https://www.linkedin.com/in/mohamed-ahmed-540631438/">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohamed%20Ahmed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/>
-</a>
-<a href="mailto:mano770088@gmail.com">
-  <img src="https://img.shields.io/badge/Email-mano770088%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohamed"/>
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Mohamed-233&style=flat-square&color=7B61FF&label=PROFILE+VIEWS" alt="Profile views"/>
-
-<br/><br/>
-
-**“Learn continuously. Build thoughtfully. Make an impact.”**
-
+<sub>mohamed@github:~$ <b>exit</b></sub>
 </div>
