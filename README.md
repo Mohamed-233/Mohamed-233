@@ -36,6 +36,8 @@ class MohamedAhmedFawzy:
 <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=42D9FF" alt="Pandas"/>
 <img src="https://img.shields.io/badge/Scikit--learn-0d1117?style=flat-square&logo=scikitlearn&logoColor=42D9FF" alt="Scikit-learn"/>
 <img src="https://img.shields.io/badge/XGBoost-0d1117?style=flat-square&logoColor=42D9FF" alt="XGBoost"/>
+<img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=42D9FF" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=42D9FF" alt="React"/>
 <img src="https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=42D9FF" alt="Streamlit"/>
 <img src="https://img.shields.io/badge/Jupyter-0d1117?style=flat-square&logo=jupyter&logoColor=42D9FF" alt="Jupyter"/>
 <img src="https://img.shields.io/badge/OWL%20%2F%20Prot%C3%A9g%C3%A9-0d1117?style=flat-square&logoColor=42D9FF" alt="OWL and Protégé"/>
@@ -51,15 +53,15 @@ class MohamedAhmedFawzy:
 ### [🍱 SaveBite](https://github.com/Mohamed-233/SaveBite)
 Food rescue platform for Nasr City, Cairo. Matches surplus meals with charities by **explainable priority scoring**, then plans the delivery with **A\*** on a real OpenStreetMap road graph.
 
-`Python` `Streamlit` `A* search` `OpenStreetMap` `SQLite`
+`FastAPI` `React` `Three.js` `A* search` `OpenStreetMap` `SQLite`
 
 </td>
 <td width="50%" valign="top">
 
 ### [🎫 Smart IT Help Desk](https://github.com/Mohamed-233/Smart-IT-Help-Desk)
-University help desk where an **OWL ontology does the thinking**: the HermiT reasoner infers each ticket's category, support team and solution. No routing rules are hard-coded.
+University help desk where an **OWL ontology does the thinking**: the HermiT reasoner infers each ticket's category, support team and solution. No routing rules are hard-coded, and a **from-scratch cognitive layer** (Naive Bayes 98.3%) explains every prediction.
 
-`Flask` `Java` `OWL API` `HermiT` `JavaScript`
+`Flask` `Java` `OWL API` `HermiT` `NumPy` `Three.js`
 
 </td>
 </tr>
