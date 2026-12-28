@@ -76,14 +76,20 @@ End-to-end ML pipeline: cleaning, EDA, and a comparison of six models (Logistic 
 </td>
 <td width="50%" valign="top">
 
-### ⟩ What I'm working on
-- Deepening my Machine Learning fundamentals
-- Building practical AI applications end to end
-- Writing clean, documented, reproducible code
+### [⌨️ TAKKA](https://github.com/Mohamed-233/takka)
+3D typing game for the browser with 22 maps and **online rooms for up to 6 players**. The server checks every word, and a player who loses the connection comes back to the same word. **[▶ Play it](https://takka.opennow.workers.dev)**
+
+`JavaScript` `Three.js` `WebGL` `Web Audio` `Cloudflare Workers`
 
 </td>
 </tr>
 </table>
+
+## ⟩ What I'm working on
+
+- Deepening my Machine Learning fundamentals
+- Building practical AI applications end to end
+- Writing clean, documented, reproducible code
 
 ## ⟩ Activity
 
